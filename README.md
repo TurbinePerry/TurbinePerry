@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hey there, I'm TurbinePerry 🍃
 
-<!--
-**TurbinePerry/TurbinePerry** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Product engineer · Exploring Java
 
-Here are some ideas to get you started:
+> Yo — Open-source maintainer • Python & Django • Danish & Croatian speaker • reading papers
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Toolbox:** `Swift & iOS` · `Rust` · `Perl` · `Zig` · `Elixir` · `Python`
+
+### Beyond code
+
+- Into puzzles and tea
+- Weekends are for side projects and long walks
+
+### Interests
+
+- CSS
+- databases
+- APIs
+
+### About me
+
+- 🌱 Learning Japanese and Slovak
+- 💬 Ask me about databases
+- ⚡ Into sci-fi novels
+- 📍 Based in Baltimore, United States
+
+### Right now
+
+- 🧪 Exploring type systems
+- 🔨 Building a game prototype
